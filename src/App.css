@@ -1,0 +1,75 @@
+/* === Navbar === */
+.navbar {
+  background-color: #01631b;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* === Navbar Items === */
+.menu-item {
+  position: relative;
+}
+
+/* === Top-Level Navbar Links (e.g., Home, About Us, Contact) === */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 12px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+/* === Dropdown Toggle Titles (e.g., Academics ▾) === */
+.dropdown-title {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 12px;
+  display: block;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* === Hover Effect for Navbar Items and Titles === */
+.nav-link:hover,
+.dropdown-title:hover {
+  background-color: #028d3c;
+}
+
+/* === Dropdown Menu Container === */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #028d3c;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  flex-direction: column;
+  z-index: 1;
+}
+
+/* === Dropdown Links === */
+.dropdown-link {
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  font-weight: normal;
+  transition: background-color 0.3s ease;
+}
+
+/* === Hover Effect for Dropdown Links === */
+.dropdown-link:hover {
+  background-color: #00aa47;
+}
+
+/* === Show Dropdown on Hover === */
+.menu-item:hover .dropdown-content {
+  display: flex;
+}
